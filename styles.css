@@ -1,0 +1,22 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+form, #filtros, ul {
+  margin-bottom: 20px;
+}
+
+input, button {
+  padding: 8px;
+  margin-right: 5px;
+}
+
+li {
+  list-style: none;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 8px;
+}
